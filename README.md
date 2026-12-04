@@ -1,4 +1,7 @@
-# ARKlight website
+<p align= center>
+  [![Built with ARKlight](https://raw.githubusercontent.com/ARKlight-Ecosystem/ARKlight/main/arklight-badge.svg)](https://github.com/ARKlight-Ecosystem/ARKlight)
+  <h1>ARKlight website</h1>
+</p>p
 
 The public website for [ARKlight](https://github.com/ARKlight-Ecosystem/ARKlight),
 written in ARKlight itself: a home page, getting started, a tutorial lesson, a
