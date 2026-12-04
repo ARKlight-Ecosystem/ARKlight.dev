@@ -1,7 +1,9 @@
 <p align= center>
-  [![Built with ARKlight](https://raw.githubusercontent.com/ARKlight-Ecosystem/ARKlight/main/arklight-badge.svg)](https://github.com/ARKlight-Ecosystem/ARKlight)
+  <a href="https://github.com/ARKlight-Ecosystem/ARKlight">
+  <img src="https://raw.githubusercontent.com/ARKlight-Ecosystem/ARKlight/main/arklight-badge.svg" alt="Built with ARKlight" height="72">
+</a>
   <h1>ARKlight website</h1>
-</p>p
+</p>
 
 The public website for [ARKlight](https://github.com/ARKlight-Ecosystem/ARKlight),
 written in ARKlight itself: a home page, getting started, a tutorial lesson, a
