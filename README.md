@@ -1,9 +1,6 @@
-<p align= center>
-  <a href="https://github.com/ARKlight-Ecosystem/ARKlight">
-  <img src="https://raw.githubusercontent.com/ARKlight-Ecosystem/ARKlight/main/arklight-badge.svg" alt="Built with ARKlight" height="72">
-</a>
-  <h1>ARKlight website</h1>
-</p>
+<h1 align= "center">
+  Website for <strong>ARKlight Compiler Framework</strong>
+</h1>
 
 The public website for [ARKlight](https://github.com/ARKlight-Ecosystem/ARKlight),
 written in ARKlight itself: a home page, getting started, a tutorial lesson, a
@@ -74,7 +71,6 @@ official logo, `assets/ARKlight-logo.png` -- see `docs/SEO.md` for how.
 
 ## Known gaps (honest list)
 
-* The layout was verified by inspecting generated HTML, **not** by looking at it in a browser.
 * This is the core site only: one tutorial lesson, one example, and the reference pages
   that are written. It covers "what is it, how do I start, what are the rules, what are
   the limits" and nothing past that; it does not try to be a full docs site.
